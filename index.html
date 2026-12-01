@@ -18,7 +18,6 @@
 <a class="logo" href="#home">Shanz & Nikz</a>
 <nav id="nav" aria-label="Primary"></nav>
 <div class="ico">
-<button type="button" class="ib lg" onclick="openAuth()">Log In / Sign Up</button>
 <button type="button" class="ib" id="tg" onclick="toggleTheme()" aria-label="Switch between light and dark mode" aria-pressed="false" title="Switch theme">🌙</button>
 <button type="button" class="ib" onclick="go('wishlist')" aria-label="Wishlist">♡ <b id="wc">0</b></button>
 <button type="button" class="ib" onclick="go('cart')" aria-label="Cart">🛒 <b id="cc">0</b></button>
@@ -33,22 +32,11 @@
 </div>
 <div class="cp">© 2026 <b>Shanz & Nikz</b>. All Rights Reserved.</div></div></footer>
 <div class="wa"><div class="wb" id="wb" role="region" aria-label="WhatsApp chat"><div class="wb-hd">Shanz & Nikz · Typically replies in minutes</div><p>Hi there 👋<br>How can I help you?</p><a href="https://wa.me/919326862648" target="_blank" rel="noopener">Start chat</a></div><button type="button" id="wbtn" onclick="toggleChat()" aria-label="Chat" aria-expanded="false" aria-controls="wb">💬</button></div>
-<dialog class="md" id="md" closedby="any" aria-labelledby="mt"><div class="mb">
-<button type="button" class="mclose" onclick="closeAuth()" aria-label="Close">✕</button>
-<div class="tabs" role="tablist"><button type="button" id="t1" class="on" role="tab" aria-selected="true" onclick="tab(1)">Log In</button><button type="button" id="t2" role="tab" aria-selected="false" onclick="tab(2)">Sign Up</button></div>
-<h1 id="mt">Welcome back</h1><small style="color:var(--mut)">Demo only: no account is created or checked.</small>
-<form id="auth-form" onsubmit="submitAuth(event)">
-<div id="nm-wrap" style="display:none"><label for="nm">Full name</label><input id="nm" name="name" autocomplete="name" placeholder="Full name"></div>
-<label for="auth-email">Email</label><input id="auth-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="you@example.com" required>
-<label for="auth-pass">Password</label><input id="auth-pass" name="password" type="password" autocomplete="current-password" placeholder="Password" required>
-<button type="submit" class="btn" style="width:100%;margin-top:10px" id="mbtn">Log In</button>
-</form></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="js/data.js"></script>
 <script src="js/utils.js"></script>
 <script src="js/state.js"></script>
 <script src="js/theme.js"></script>
-<script src="js/auth.js"></script>
 <script src="js/components.js"></script>
 <script src="js/pages/home.js"></script>
 <script src="js/pages/category.js"></script>

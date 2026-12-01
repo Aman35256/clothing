@@ -1,0 +1,1 @@
+function about(){return '<div class="pg"><h1 class="sec">About Us</h1><p>We are an ethnic and fusion wear brand bringing you the most beautiful looking outfits but with no compromise on the quality. We will keep coming with beautiful outfits that can win your heart and be part of some beautiful moment in your life.</p></div>'}
